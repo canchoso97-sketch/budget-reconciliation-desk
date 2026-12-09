@@ -1,0 +1,19 @@
+# Only the standalone demo source and its documentation belong in this repository.
+/*
+!/.gitignore
+!/README.md
+!/test_reconciliation.mjs
+!/docs/
+/docs/*
+!/docs/modules.md
+!/docs/demo.md
+!/docs/images/
+/docs/images/*
+!/docs/images/review-desktop.png
+!/docs/images/review-mobile.png
+!/public/
+/public/*
+!/public/index.html
+!/public/style.css
+!/public/app.mjs
+!/public/reconciliation.mjs

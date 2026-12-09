@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Budget Reconciliation Desk</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div>
+        <h1>Budget Reconciliation Desk</h1>
+        <p>Compare approved amounts with the ledger and document exceptions.</p>
+      </div>
+      <span class="sample">Fictional data · USD</span>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="ledger" aria-labelledby="budget-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="budget-title">Budget lines</h2>
+          <p id="summary"></p>
+        </div>
+        <button id="export" class="button secondary" type="button">Export CSV</button>
+      </div>
+      <div class="table-frame">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Budget line</th>
+              <th scope="col" class="amount">Approved</th>
+              <th scope="col" class="amount">Ledger</th>
+              <th scope="col">Finding</th>
+            </tr>
+          </thead>
+          <tbody id="budget-lines"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="review" aria-labelledby="review-title">
+      <h2 id="review-title">Review</h2>
+      <p id="selected-line" class="selected-line"></p>
+      <p id="detail" aria-live="polite"></p>
+      <form id="review-form">
+        <label for="review-note">Review note</label>
+        <textarea id="review-note" name="note" rows="4" maxlength="500" required></textarea>
+        <div class="form-actions">
+          <button class="button primary" type="submit">Save note</button>
+          <p id="feedback" role="status"></p>
+        </div>
+      </form>
+    </section>
+    <noscript>This demo requires JavaScript.</noscript>
+  </main>
+</body>
+</html>
